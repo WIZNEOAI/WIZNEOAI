@@ -1,15 +1,25 @@
-### WIZNEO · AI agents that actually ship
+<img align="right" width="154" src="./wiz-mini.png" alt="Wiz Mini con lentes negros y gabardina de circuitos verdes">
 
-We build with agents every day and open what works. Home of the **WIZ AI Club** community.
-*Construimos con agentes todos los días y abrimos lo que funciona. Español primero.*
+# WIZNEO
 
----
+**Reprograma tu realidad.**
 
-| | Repo | What it is |
-|---|---|---|
-| 💬 | [manychat-mcp](https://github.com/WIZNEOAI/manychat-mcp) | MCP server and CLI for ManyChat, with a fail-closed guard for Meta's messaging policy · AGPL-3.0 |
-| ☁️ | [cloudroom-core](https://github.com/WIZNEOAI/cloudroom-core) | Self-hostable Rust runtime that runs Claude Code, Codex and pi in the cloud · Apache-2.0 |
-| 🌐 | [agent-ready-web](https://github.com/WIZNEOAI/agent-ready-web) | One capability contract for the agentic web: define once, govern once, expose safely · Apache-2.0 |
+Soy Ulises Arellano. Construyo herramientas para agentes de IA y enseño en español cómo probarlas con tareas reales.
 
-**How we work** — every correction becomes a test · reviewers come from a different vendor than the builder ·
-a gate lives where something gets blocked · humans merge.
+[Explora WIZNEO](https://wizneo.org) · [Ver proyectos](https://github.com/WIZNEOAI?tab=repositories)
+
+<br clear="right">
+
+## ¿Qué quieres construir?
+
+| Quiero… | Empieza aquí |
+| --- | --- |
+| Conectar un agente a ManyChat y respetar las reglas de mensajería de Meta | [manychat-mcp](https://github.com/WIZNEOAI/manychat-mcp) |
+| Ejecutar Claude Code, Codex o pi en mi propia infraestructura | [cloudroom-core](https://github.com/WIZNEOAI/cloudroom-core) |
+| Definir qué acciones puede ejecutar un agente en mi sitio web | [agent-ready-web](https://github.com/WIZNEOAI/agent-ready-web) |
+
+## Cómo trabajo
+
+Primero reproduzco el problema. Cuando lo corrijo, convierto ese caso en una prueba para detectar si vuelve a fallar. Un humano revisa el cambio antes de integrarlo.
+
+En **WIZ AI Club** enseñamos ese proceso desde la primera idea hasta una demo que puedes comprobar.
